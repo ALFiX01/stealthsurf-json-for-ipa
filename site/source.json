@@ -1,0 +1,31 @@
+{
+  "name": "StealthSurf (unofficial)",
+  "identifier": "stealthsurf.unofficial.source",
+  "sourceURL": "https://alfix01.github.io/stealthsurf-json-for-ipa/source.json",
+  "iconURL": "https://alfix01.github.io/stealthsurf-json-for-ipa/fallback.png",
+  "apps": [
+    {
+      "name": "StealthSurf",
+      "bundleIdentifier": "net.stealthsurf.ios",
+      "developerName": "StealthSurf",
+      "localizedDescription": "Latest IPA from the StealthSurf CDN. Unofficial source.",
+      "iconURL": "https://alfix01.github.io/stealthsurf-json-for-ipa/fallback.png",
+      "versions": [
+        {
+          "version": "1.0.18",
+          "buildVersion": "152",
+          "date": "2026-12-13T18:29:28+00:00",
+          "size": 118543212,
+          "downloadURL": "https://cdn.stealthsurf.net/app/ios/latest/StealthSurf.ipa",
+          "sha256": "81bc2cbbdfda63ef75003e503aa30424e979ca16dfac9cb1d68b9fb58f53fb77"
+        }
+      ],
+      "version": "1.0.18",
+      "versionDate": "2026-12-13T18:29:28+00:00",
+      "downloadURL": "https://cdn.stealthsurf.net/app/ios/latest/StealthSurf.ipa",
+      "size": 118543212,
+      "appPermissions": {}
+    }
+  ],
+  "news": []
+}
