@@ -13,17 +13,17 @@
       "versions": [
         {
           "version": "1.0.18",
-          "buildVersion": "156",
-          "date": "2026-12-16T11:48:14+00:00",
-          "size": 118719140,
+          "buildVersion": "157",
+          "date": "2026-12-17T08:30:51+00:00",
+          "size": 119148578,
           "downloadURL": "https://cdn.stealthsurf.net/app/ios/latest/StealthSurf.ipa",
-          "sha256": "87879a624c2003d47acf53da5f92ef9ac1aee4ec16398874914b801f376d302b"
+          "sha256": "04d3b3ee58e43726b9da1c18fd8988db37e95fd029cc6a2f26a99b547cdb5156"
         }
       ],
       "version": "1.0.18",
-      "versionDate": "2026-12-16T11:48:14+00:00",
+      "versionDate": "2026-12-17T08:30:51+00:00",
       "downloadURL": "https://cdn.stealthsurf.net/app/ios/latest/StealthSurf.ipa",
-      "size": 118719140,
+      "size": 119148578,
       "appPermissions": {}
     }
   ],
